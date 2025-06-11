@@ -33,9 +33,9 @@ import (
 
 	"maps"
 
-	"github.com/perses/perses-operator/api/v1alpha1"
-	"github.com/perses/perses-operator/internal/perses/common"
-	"github.com/perses/perses-operator/internal/subreconciler"
+	"github.com/peteryurkovich/perses-operator/api/v1alpha1"
+	"github.com/peteryurkovich/perses-operator/internal/perses/common"
+	"github.com/peteryurkovich/perses-operator/internal/subreconciler"
 )
 
 var slog = logger.WithField("module", "service_controller")

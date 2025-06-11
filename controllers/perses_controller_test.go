@@ -8,9 +8,9 @@ import (
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
-	persesv1alpha1 "github.com/perses/perses-operator/api/v1alpha1"
-	persescontroller "github.com/perses/perses-operator/controllers/perses"
-	"github.com/perses/perses-operator/internal/perses/common"
+	persesv1alpha1 "github.com/peteryurkovich/perses-operator/api/v1alpha1"
+	persescontroller "github.com/peteryurkovich/perses-operator/controllers/perses"
+	"github.com/peteryurkovich/perses-operator/internal/perses/common"
 	persesconfig "github.com/peteryurkovich/perses/pkg/model/api/config"
 	appsv1 "k8s.io/api/apps/v1"
 	corev1 "k8s.io/api/core/v1"

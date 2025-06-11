@@ -13,7 +13,7 @@ import (
 	"github.com/peteryurkovich/perses/pkg/model/api/v1/common"
 	"github.com/peteryurkovich/perses/pkg/model/api/v1/secret"
 
-	persesv1alpha1 "github.com/perses/perses-operator/api/v1alpha1"
+	persesv1alpha1 "github.com/peteryurkovich/perses-operator/api/v1alpha1"
 )
 
 const tokenPath = "/var/run/secrets/kubernetes.io/serviceaccount/token"

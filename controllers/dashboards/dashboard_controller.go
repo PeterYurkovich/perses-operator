@@ -28,8 +28,8 @@ import (
 	ctrl "sigs.k8s.io/controller-runtime"
 	"sigs.k8s.io/controller-runtime/pkg/client"
 
-	persesv1alpha1 "github.com/perses/perses-operator/api/v1alpha1"
-	"github.com/perses/perses-operator/internal/subreconciler"
+	persesv1alpha1 "github.com/peteryurkovich/perses-operator/api/v1alpha1"
+	"github.com/peteryurkovich/perses-operator/internal/subreconciler"
 )
 
 var dlog = logger.WithField("module", "dashboard_controller")

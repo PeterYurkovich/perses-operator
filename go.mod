@@ -1,4 +1,4 @@
-module github.com/perses/perses-operator
+module github.com/peteryurkovich/perses-operator
 
 go 1.24.0
 
@@ -98,7 +98,6 @@ require (
 	github.com/mwitkow/go-conntrack v0.0.0-20190716064945-2f068394615f // indirect
 	github.com/nexucis/lamenv v0.5.2 // indirect
 	github.com/perses/common v0.27.1-0.20250326140707-96e439b14e0e // indirect
-	github.com/perses/perses v0.51.0 // indirect
 	github.com/pjbgf/sha1cd v0.3.0 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
