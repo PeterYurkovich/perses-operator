@@ -1750,6 +1750,17 @@
                                   "enable_native": {
                                     "type": "boolean"
                                   },
+                                  "kubernetes": {
+                                    "properties": {
+                                      "enabled": {
+                                        "type": "boolean"
+                                      },
+                                      "kubeconfig": {
+                                        "type": "string"
+                                      }
+                                    },
+                                    "type": "object"
+                                  },
                                   "oauth": {
                                     "items": {
                                       "properties": {
@@ -2136,6 +2147,9 @@
                                   "type": "object"
                                 },
                                 "type": "array"
+                              },
+                              "kubernetes": {
+                                "type": "boolean"
                               }
                             },
                             "type": "object"

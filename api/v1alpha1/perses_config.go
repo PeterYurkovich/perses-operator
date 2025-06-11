@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	"github.com/brunoga/deep"
-	"github.com/perses/perses/pkg/model/api/config"
+	"github.com/peteryurkovich/perses/pkg/model/api/config"
 )
 
 type PersesConfig struct {

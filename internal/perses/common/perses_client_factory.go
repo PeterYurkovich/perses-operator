@@ -8,10 +8,10 @@ import (
 
 	"sigs.k8s.io/controller-runtime/pkg/client"
 
-	v1 "github.com/perses/perses/pkg/client/api/v1"
-	clientConfig "github.com/perses/perses/pkg/client/config"
-	"github.com/perses/perses/pkg/model/api/v1/common"
-	"github.com/perses/perses/pkg/model/api/v1/secret"
+	v1 "github.com/peteryurkovich/perses/pkg/client/api/v1"
+	clientConfig "github.com/peteryurkovich/perses/pkg/client/config"
+	"github.com/peteryurkovich/perses/pkg/model/api/v1/common"
+	"github.com/peteryurkovich/perses/pkg/model/api/v1/secret"
 
 	persesv1alpha1 "github.com/perses/perses-operator/api/v1alpha1"
 )

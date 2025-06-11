@@ -1772,6 +1772,13 @@ spec:
                             properties:
                               enable_native:
                                 type: boolean
+                              kubernetes:
+                                properties:
+                                  enabled:
+                                    type: boolean
+                                  kubeconfig:
+                                    type: string
+                                type: object
                               oauth:
                                 items:
                                   properties:
@@ -2101,6 +2108,8 @@ spec:
                               - scopes
                               type: object
                             type: array
+                          kubernetes:
+                            type: boolean
                         type: object
                       cookie:
                         description: Cookie configuration

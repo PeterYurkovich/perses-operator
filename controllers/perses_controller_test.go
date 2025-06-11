@@ -11,7 +11,7 @@ import (
 	persesv1alpha1 "github.com/perses/perses-operator/api/v1alpha1"
 	persescontroller "github.com/perses/perses-operator/controllers/perses"
 	"github.com/perses/perses-operator/internal/perses/common"
-	persesconfig "github.com/perses/perses/pkg/model/api/config"
+	persesconfig "github.com/peteryurkovich/perses/pkg/model/api/config"
 	appsv1 "k8s.io/api/apps/v1"
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/api/errors"
